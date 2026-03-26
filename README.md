@@ -381,6 +381,23 @@ For detailed configuration, please refer to the [Knowledge Graph Configuration G
 
 Please refer to the [MCP Configuration Guide](./mcp-server/MCP_CONFIG.md) for the necessary setup.
 
+### 📚 Interactive Learning Course
+
+WeKnora now includes a [codebase-to-course](https://github.com/zarazhangrui/codebase-to-course) skill that can transform the entire codebase (or specific modules) into a beautiful, interactive single-page HTML course. This is perfect for:
+
+- **New contributors** wanting to understand the architecture quickly
+- **Users** learning how RAG and document understanding works under the hood
+- **Developers** using AI coding tools who need to understand the system to better direct AI assistants
+
+The generated course includes:
+- Scroll-based modules with progress tracking
+- Code-to-plain-English translations of real WeKnora code
+- Animated data flow visualizations
+- Interactive quizzes testing practical understanding
+- Glossary tooltips for every technical term
+
+**To generate a course:** Use Claude Code with the trigger phrase "Turn this codebase into an interactive course" or see the [Codebase-to-Course Guide](./docs/CODEBASE_TO_COURSE.md) for details.
+
 ## 📘 API Reference
 
 Troubleshooting FAQ: [Troubleshooting FAQ](./docs/QA.md)
